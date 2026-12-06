@@ -36,8 +36,7 @@ bool OAuthRedirectListener::OpenSocket(uint16_t Port)
         CloseSocket();
         return false;
     }
-
-    //maybe we do a WaitForCallback() at the end here 
+    
     return true;
 }
 
